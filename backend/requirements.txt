@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+sqlalchemy
+argon2-cffi
+PyJWT
+email-validator
+slowapi
+pytest
+httpx
+alembic

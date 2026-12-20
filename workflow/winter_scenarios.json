@@ -1,0 +1,75 @@
+{
+  "title": "Scenario",
+  "type": "object",
+  "required": [
+    "scenario_id",
+    "type",
+    "affected_segment",
+    "severity",
+    "start_time",
+    "end_time",
+    "source",
+    "status",
+    "confidence",
+    "effect",
+    "suggested_response"
+  ],
+  "properties": {
+    "scenario_id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "dense_fog",
+        "heavy_snowfall",
+        "road_closure",
+        "transport_delay",
+        "extreme_cold",
+        "landslide_report"
+      ]
+    },
+    "affected_segment": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "severe"
+      ]
+    },
+    "start_time": {
+      "type": "string"
+    },
+    "end_time": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "simulated",
+        "reported",
+        "confirmed"
+      ]
+    },
+    "confidence": {
+      "type": "string"
+    },
+    "effect": {
+      "enum": [
+        "delay",
+        "reduced_access",
+        "closed",
+        "outdoor_risk",
+        "needs_verification"
+      ]
+    },
+    "suggested_response": {
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

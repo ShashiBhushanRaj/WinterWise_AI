@@ -1,0 +1,67 @@
+{
+  "title": "RevisedItinerary",
+  "type": "object",
+  "required": [
+    "trip_id",
+    "disruption_id",
+    "changes",
+    "requires_user_approval"
+  ],
+  "properties": {
+    "trip_id": {
+      "type": "string"
+    },
+    "disruption_id": {
+      "type": "string"
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "activity_id",
+          "change_type",
+          "reason"
+        ],
+        "properties": {
+          "activity_id": {
+            "type": "string"
+          },
+          "change_type": {
+            "enum": [
+              "kept",
+              "rescheduled",
+              "replaced",
+              "removed"
+            ]
+          },
+          "new_day": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "replacement": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "extra_cost_inr": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "requires_user_approval": {
+      "type": "boolean"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "RiskResult",
+  "type": "object",
+  "required": [
+    "segment_id",
+    "category",
+    "data_confidence",
+    "factors"
+  ],
+  "properties": {
+    "segment_id": {
+      "type": "string"
+    },
+    "score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "category": {
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "closed",
+        "unknown"
+      ]
+    },
+    "factors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "data_confidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "source_timestamp": {
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

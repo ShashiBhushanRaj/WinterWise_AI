@@ -1,0 +1,35 @@
+{
+  "traveller": {
+    "id": "T1",
+    "name": "Demo Family",
+    "group_size": 4,
+    "age_bands": ["40-50", "35-45", "10-15", "5-10"],
+    "needs": ["child_friendly"]
+  },
+  "trip": {
+    "id": "TRIP001",
+    "origin": "Delhi",
+    "destination": "Manali",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-24",
+    "transport": "car",
+    "budget_inr": 30000
+  },
+  "segments": [
+    {"segment_id": "S1", "from": "Delhi", "to": "Chandigarh", "road_type": "highway", "max_elevation_m": 350},
+    {"segment_id": "S2", "from": "Chandigarh", "to": "Mandi", "road_type": "hill", "max_elevation_m": 1500},
+    {"segment_id": "S3", "from": "Mandi", "to": "Kullu", "road_type": "hill", "max_elevation_m": 1300},
+    {"segment_id": "S4", "from": "Kullu", "to": "Manali", "road_type": "hill", "max_elevation_m": 2050},
+    {"segment_id": "S5", "from": "Manali", "to": "Solang Valley", "road_type": "high_altitude", "max_elevation_m": 2500}
+  ],
+  "activities": [
+    {"id": "A1", "name": "Drive Delhi to Manali", "day": 1, "depends_on": ["S1", "S2", "S3", "S4"], "outdoor": false, "departure_hour": 6, "duration_hours": 12},
+    {"id": "A2", "name": "Solang Valley visit", "day": 2, "depends_on": ["S5"], "outdoor": true, "departure_hour": 9, "duration_hours": 8},   
+    {"id": "A3", "name": "Manali local sightseeing", "day": 3, "depends_on": [], "outdoor": true},
+    {"id": "A4", "name": "Adventure activity at Solang", "day": 4, "depends_on": ["S5"], "outdoor": true, "departure_hour": 9, "duration_hours": 8},
+    {"id": "A5", "name": "Return to Delhi", "day": 5, "depends_on": ["S4", "S3", "S2", "S1"], "outdoor": false, "departure_hour": 6, "duration_hours": 12}
+  ],
+  "accommodation": [
+    {"id": "H1", "name": "Demo Hotel Manali", "location": "Manali", "check_in_day": 1, "check_out_day": 5, "cost_inr": 12000}
+  ]
+}

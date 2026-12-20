@@ -1,0 +1,33 @@
+{
+  "title": "RouteSegment",
+  "type": "object",
+  "required": [
+    "segment_id",
+    "from",
+    "to",
+    "road_type",
+    "max_elevation_m"
+  ],
+  "properties": {
+    "segment_id": {
+      "type": "string"
+    },
+    "from": {
+      "type": "string"
+    },
+    "to": {
+      "type": "string"
+    },
+    "road_type": {
+      "enum": [
+        "highway",
+        "hill",
+        "high_altitude"
+      ]
+    },
+    "max_elevation_m": {
+      "type": "number"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
